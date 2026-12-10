@@ -20,3 +20,7 @@ Raw EEG, encoder weights, feature caches and full fitted-model/prediction archiv
 - Farabbi et al., Zenodo: https://doi.org/10.5281/zenodo.5882500
 
 The manuscript and methods records retain each experiment's development, confirmation, and descriptive roles. The source inventory identifies external runtime inputs that are not supplied by this release.
+
+---
+
+**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/low-channel-eeg-adaptation](https://yimings.com.cn/research/low-channel-eeg-adaptation)
