@@ -21,6 +21,12 @@ Raw EEG, encoder weights, feature caches and full fitted-model/prediction archiv
 
 The manuscript and methods records retain each experiment's development, confirmation, and descriptive roles. The source inventory identifies external runtime inputs that are not supplied by this release.
 
+## License
+
+The code, scripts, protocols, and result records in this repository are released under the [MIT License](LICENSE).
+
+The MIT License does not cover the manuscript itself: `paper/manuscript.tex` and any compiled manuscript PDF are not licensed for reuse.
+
 ---
 
 **Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/low-channel-eeg-adaptation](https://yimings.com.cn/research/low-channel-eeg-adaptation)
