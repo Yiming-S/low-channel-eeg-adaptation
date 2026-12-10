@@ -23,4 +23,4 @@ The manuscript and methods records retain each experiment's development, confirm
 
 ---
 
-**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/low-channel-eeg-adaptation](https://yimings.com.cn/research/low-channel-eeg-adaptation)
+**Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/low-channel-eeg-adaptation](https://yimings.com.cn/research/low-channel-eeg-adaptation)
